@@ -1,0 +1,42 @@
+{
+  "database": {
+    "mode": "simulation",
+    "host": "localhost",
+    "port": 3306,
+    "database": "healthcare_workflow",
+    "user": "app_user",
+    "password": "change_me_in_production",
+    "pool_size": 5,
+    "query_timeout": 30
+  },
+  "memory": {
+    "redis_enabled": false,
+    "redis_host": "localhost",
+    "redis_port": 6379,
+    "redis_db": 0,
+    "session_ttl_seconds": 3600
+  },
+  "human_in_the_loop": {
+    "enabled": true,
+    "interrupt_before": ["triage_agent"]
+  },
+  "workflow": {
+    "max_retries": 3,
+    "retry_initial_delay_seconds": 1.0,
+    "retry_backoff_factor": 2.0
+  },
+  "notifications": {
+    "channel": "log",
+    "smtp_host": "smtp.example.com",
+    "smtp_port": 587,
+    "smtp_user": "notifications@example.com",
+    "smtp_password": "change_me_in_production",
+    "from_address": "no-reply@example.com",
+    "admin_email": "admin@example.com"
+  },
+  "llm": {
+    "model": "gpt-4o",
+    "temperature": 0,
+    "max_tokens": 1000
+  }
+}

@@ -1,0 +1,11 @@
+langchain==0.3.25
+langchain-openai==0.3.16
+langchain-core==0.3.59
+langgraph==0.4.5
+langgraph-checkpoint==2.0.25
+openai==1.82.0
+mysql-connector-python==9.3.0
+redis==5.3.0
+pytest==8.3.5
+pytest-asyncio==0.26.0
+python-dotenv==1.1.0
