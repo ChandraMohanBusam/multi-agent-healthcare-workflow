@@ -80,7 +80,7 @@ def post_eligibility_state(post_intake_state):
             "patient_id": "P001",
             "plan_type": "PPO",
             "coverage_start": "2025-01-01",
-            "coverage_end": "2025-12-31",
+            "coverage_end": "2035-12-31",
             "copay": 25.00,
             "eligible": True,
         },

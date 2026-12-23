@@ -2,7 +2,7 @@ langchain==0.3.25
 langchain-openai==0.3.16
 langchain-core==0.3.59
 langgraph==0.4.5
-langgraph-checkpoint==2.0.25
+langgraph-checkpoint==2.0.26
 openai==1.82.0
 mysql-connector-python==9.3.0
 redis==5.3.0

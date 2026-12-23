@@ -46,10 +46,10 @@ INSERT INTO patients (patient_id, name, dob, insurance_id, status) VALUES
 ('P004', 'Angela Brooks', '1955-07-22', 'INS-3381', 'active');
 
 INSERT INTO eligibility (patient_id, plan_type, coverage_start, coverage_end, copay, eligible) VALUES
-('P001', 'PPO',                '2025-01-01', '2025-12-31', 25.00, 1),
-('P002', 'HMO',                '2025-01-01', '2025-12-31', 15.00, 1),
+('P001', 'PPO',                '2025-01-01', '2035-12-31', 25.00, 1),
+('P002', 'HMO',                '2025-01-01', '2035-12-31', 15.00, 1),
 ('P003', 'PPO',                '2024-01-01', '2024-12-31', 30.00, 0),
-('P004', 'Medicare Advantage', '2025-01-01', '2025-12-31',  0.00, 1);
+('P004', 'Medicare Advantage', '2025-01-01', '2035-12-31',  0.00, 1);
 
 INSERT INTO workflow_queue (queue_id, patient_id, request_type, priority, status, created_at) VALUES
 ('Q-10041', 'P001', 'prior_authorization', NULL, 'pending', '2025-05-09 08:30:00'),

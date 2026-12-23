@@ -58,7 +58,7 @@ def _load_config() -> dict:
 
 def route_after_intake(state: AgentState) -> str:
     """Route after intake agent completes."""
-    next_step = state.get("next", "rollback")
+    next_step = state.get("next") or "rollback"
     logger.info("route_after_intake", correlation_id=state.get("correlation_id"),
                 next_step=next_step, intake_status=state.get("intake_status"))
     return next_step
@@ -66,7 +66,7 @@ def route_after_intake(state: AgentState) -> str:
 
 def route_after_eligibility(state: AgentState) -> str:
     """Route after eligibility agent completes."""
-    next_step = state.get("next", "rollback")
+    next_step = state.get("next") or "rollback"
     logger.info("route_after_eligibility",
                 correlation_id=state.get("correlation_id"),
                 next_step=next_step,
@@ -76,7 +76,7 @@ def route_after_eligibility(state: AgentState) -> str:
 
 def route_after_triage(state: AgentState) -> str:
     """Route after triage agent completes."""
-    next_step = state.get("next", "health_check")
+    next_step = state.get("next") or "health_check"
     # Always go through health_check after triage
     logger.info("route_after_triage", correlation_id=state.get("correlation_id"),
                 next_step="health_check", priority=state.get("priority"))
@@ -85,7 +85,7 @@ def route_after_triage(state: AgentState) -> str:
 
 def route_after_health_check(state: AgentState) -> str:
     """Route after health check node."""
-    next_step = state.get("next", "rollback")
+    next_step = state.get("next") or "rollback"
     logger.info("route_after_health_check",
                 correlation_id=state.get("correlation_id"),
                 next_step=next_step)

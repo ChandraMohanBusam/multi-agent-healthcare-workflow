@@ -71,8 +71,7 @@ def send_notification(
         return _send_smtp(summary, config, correlation_id)
 
     # Default: log channel
-    logger.info("workflow_notification_sent", correlation_id=correlation_id,
-                **summary)
+    logger.info("workflow_notification_sent", **summary)
     return {
         "success": True,
         "channel": "log",
